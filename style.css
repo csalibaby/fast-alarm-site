@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  color: #17231f;
+  background: #f7faf8;
+  line-height: 1.65;
+  --green: #195b46;
+  --muted: #465850;
+  --line: #d5e2db;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+a { color: var(--green); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: .12em; }
+a:focus-visible { outline: 3px solid #277659; outline-offset: 4px; }
+img { display: block; }
+header { border-bottom: 1px solid var(--line); }
+header, footer { padding: 1rem clamp(1.25rem, 5vw, 3rem); }
+.brand { display: inline-flex; align-items: center; gap: .7rem; color: inherit; text-decoration: none; font-weight: 700; }
+.brand img { border-radius: .55rem; }
+footer { border-top: 1px solid var(--line); }
+footer nav { display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem 1.5rem; }
+main { flex: 1; }
+h1, h2 { line-height: 1.15; letter-spacing: -.025em; }
+h1 { margin: 0 0 1rem; font-size: clamp(2.3rem, 6vw, 4rem); }
+h2 { margin: 2rem 0 .6rem; font-size: 1.3rem; }
+p { margin: 0 0 1rem; }
+li + li { margin-top: .45rem; }
+.hero { width: min(100%, 45rem); margin: auto; display: grid; align-content: center; justify-items: center; padding: 4.5rem 1.25rem; text-align: center; }
+.hero-icon { border-radius: 1.35rem; margin-bottom: 1.25rem; box-shadow: 0 8px 24px #173e3124; }
+.hero p { max-width: 31rem; color: var(--muted); font-size: 1.15rem; }
+.button { display: inline-block; padding: .7rem 1.3rem; border-radius: .65rem; background: var(--green); color: white; text-decoration: none; font-weight: 700; margin-top: .45rem; }
+.button:hover { background: #144937; }
+.article { width: min(100%, 47rem); margin-inline: auto; padding: clamp(2.25rem, 6vw, 4rem) 1.25rem; overflow-wrap: anywhere; }
+.intro, .byline { color: var(--muted); }
+.contact { margin-block: 1.5rem; padding: 1.2rem; border: 1px solid var(--line); border-radius: .75rem; background: #eaf4ef; }
+.contact h2 { margin-top: 0; }
+.contact p { margin-bottom: 0; }
